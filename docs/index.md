@@ -46,8 +46,10 @@
 
 ## ■ アイディア
 
-- [[シナリオ]登場予定MS](./idea/scenario/20261221-ms.md)
-- [[シナリオ]NPC](./idea/scenario/20261209-npc.md)
+- [[NPC]初期クルーと関連重要NPC](./idea/npc/20261222-crew.md)
+- [[メカ]登場予定艦船](./idea/mecha/20261222-ship.md)
+- [[メカ]登場予定MS](./idea/mecha/20261221-ms.md)
+- [[NPC]NPC](./idea/npc/20261209-npc.md)
 - [[シナリオ]歴史](./idea/scenario/20261209-history.md)
 
 ## ■ 関連ページ
